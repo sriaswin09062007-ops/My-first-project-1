@@ -1,0 +1,6 @@
+message,predicted_spam,prob_spam,label
+winner claim your free cash prize now,1,1.0,SPAM
+meeting schedule tomorrow please review report,0,0.0,NOT SPAM
+urgent offer claim prize cash,1,1.0,SPAM
+hello class deadline assignment update,0,0.0,NOT SPAM
+free money winner urgent claim now,1,1.0,SPAM

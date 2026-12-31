@@ -1,0 +1,81 @@
+message,actual_spam,predicted_spam,prob_spam
+please report update meeting schedule report,0,0,0.0
+winner prize claim free prize,1,1,1.0
+cash cash prize offer winner free free offer please team,1,1,1.0
+update update document,0,0,0.0012
+document please team,0,0,0.0015
+update team team project report tomorrow claim winner,0,0,0.0005
+please schedule deadline team review offer offer,0,0,0.0009
+tomorrow report report review team meeting claim winner,0,0,0.0009
+document schedule team schedule document update,0,0,0.0
+cash claim free prize winner free claim,1,1,1.0
+prize urgent urgent free urgent offer free winner deadline document,1,1,1.0
+winner prize prize,1,1,0.9991
+prize urgent winner cash cash winner,1,1,1.0
+team update update report claim prize,0,0,0.0101
+team hello hello hello team class meeting,0,0,0.0
+offer winner urgent offer winner schedule class,1,1,0.9997
+document deadline team review deadline team update review,0,0,0.0
+prize cash offer,1,1,0.9989
+claim offer urgent offer winner urgent urgent cash free,1,1,1.0
+report schedule meeting schedule hello team tomorrow please please,0,0,0.0
+class schedule please please,0,0,0.0001
+update tomorrow document tomorrow document please update project,0,0,0.0
+winner cash cash cash prize,1,1,1.0
+please document meeting report schedule team tomorrow team class,0,0,0.0
+offer cash urgent prize prize,1,1,1.0
+free free offer cash prize urgent claim claim cash update deadline,1,1,1.0
+winner free claim claim urgent free free,1,1,1.0
+class report team please project meeting hello,0,0,0.0
+please please team meeting project,0,0,0.0
+winner urgent urgent urgent cash offer urgent free cash please update,1,1,1.0
+offer winner claim please report,1,1,0.9082
+update document review claim offer,0,0,0.1283
+cash cash winner review deadline,1,1,0.9463
+report document project,0,0,0.003
+team class update class report hello winner prize,0,0,0.0002
+claim urgent free prize offer claim prize,1,1,1.0
+class project meeting review hello team team please free offer,0,0,0.0
+prize free prize cash prize winner cash urgent,1,1,1.0
+offer free winner claim prize free winner review update,1,1,1.0
+team review hello team schedule deadline review hello meeting free cash,0,0,0.0
+free prize urgent,1,1,0.9995
+prize offer cash winner prize prize prize team deadline,1,1,1.0
+claim claim cash review meeting,1,1,0.9464
+meeting review schedule document report,0,0,0.0001
+urgent cash claim claim,1,1,0.9999
+hello meeting class tomorrow deadline report please prize offer,0,0,0.0
+schedule update review review project tomorrow deadline,0,0,0.0
+please report update report,0,0,0.0001
+document deadline document document class tomorrow review class,0,0,0.0
+report schedule tomorrow report hello report team document team,0,0,0.0
+team project tomorrow,0,0,0.0026
+team hello document,0,0,0.001
+urgent winner claim claim,1,1,0.9999
+free free claim winner project review,1,1,0.9985
+claim winner free claim claim cash offer winner project meeting,1,1,1.0
+free cash claim,1,1,0.9994
+report tomorrow project project tomorrow project update update urgent free,0,0,0.0
+report project review project deadline tomorrow class tomorrow meeting,0,0,0.0
+free offer urgent cash claim claim free,1,1,1.0
+prize prize cash offer prize,1,1,1.0
+winner prize claim prize claim urgent,1,1,1.0
+report update project tomorrow deadline hello tomorrow please please offer winner,0,0,0.0
+urgent claim claim prize,1,1,0.9999
+cash urgent urgent cash offer,1,1,1.0
+deadline schedule please schedule review project project review class free offer,0,0,0.0
+free free cash offer please class,1,1,0.9966
+offer urgent offer claim free free offer,1,1,1.0
+document please tomorrow class project team update,0,0,0.0
+hello team review deadline review meeting,0,0,0.0
+class document deadline tomorrow,0,0,0.0002
+hello document team tomorrow free winner,0,0,0.0313
+prize prize free claim urgent claim winner winner offer,1,1,1.0
+free prize claim offer winner free,1,1,1.0
+class please document review urgent cash,0,0,0.0311
+offer offer cash cash cash offer claim cash,1,1,1.0
+prize free offer claim prize free cash team team,1,1,1.0
+meeting project team review tomorrow please free claim,0,0,0.0006
+free cash cash cash review schedule,1,1,0.9971
+winner urgent free,1,1,0.9997
+deadline document class,0,0,0.0017
